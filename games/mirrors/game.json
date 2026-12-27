@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "mirrors",
+  "title": "Mirror's Edge",
+  "disc": "Mirror's Edge (USA)",
+  "prefix": "MIRRORS",
+  "bundle_id": "io.github.sanyokkua.mirrors",
+  "category": "public.app-category.games",
+  "ready": true,
+  "not_ready_message": "",
+  "xex": {
+    "title_id": "0x45410850",
+    "sha256": "a4e0b77ed2fef3635e77211aa288ea32bb1aa7ab4a1a8ef378e4a36100c798d6",
+    "edition": "USA",
+    "other_editions": {}
+  },
+  "frameworks": ["libSDL3.0.dylib", "libxma.dylib"],
+  "copy": ["default.xex", "TdGame"],
+  "data_files": ["*.xxx", "*.tfc", "*.bik"],
+  "space_needed_mb": 8500
+}
